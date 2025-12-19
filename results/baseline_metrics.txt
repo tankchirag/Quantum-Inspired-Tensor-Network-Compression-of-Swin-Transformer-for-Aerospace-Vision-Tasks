@@ -1,0 +1,8 @@
+Baseline Swin Transformer Metrics
+---------------------------------
+Best Val Accuracy: 0.9754
+Parameters: 27527044
+Model Size (MB): 105.07
+Latency (ms): 23.11
+Avg Epoch Time (s): 218.74
+Peak GPU Memory (MB): 3644.17
