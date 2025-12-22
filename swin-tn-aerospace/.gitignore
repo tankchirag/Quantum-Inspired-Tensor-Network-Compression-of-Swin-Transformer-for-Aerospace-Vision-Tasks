@@ -1,7 +1,27 @@
-data/
-results/
+# Python
 __pycache__/
-*.pth
-*.pt
-*.log
+*.pyc
+*.pyo
+
+# Environments
+venv/
+swin_tn/
 .env
+
+# Datasets
+data/
+datasets/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+
+# Ignore all checkpoints by default
+checkpoints/*
+
+# BUT allow final artifacts
+!results/*.png
+!results/*.pth
+!results/*.csv
