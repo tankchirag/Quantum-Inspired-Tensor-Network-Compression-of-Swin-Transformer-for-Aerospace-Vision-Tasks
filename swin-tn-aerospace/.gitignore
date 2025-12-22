@@ -21,7 +21,4 @@ datasets/
 # Ignore all checkpoints by default
 checkpoints/*
 
-# BUT allow final artifacts
-!results/*.png
-!results/*.pth
-!results/*.csv
+
